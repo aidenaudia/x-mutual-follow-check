@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "X Mutual Follow Check",
+  "version": "1.0.0",
+  "description": "Mark mutual-follow and one-way-follow users on x.com.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

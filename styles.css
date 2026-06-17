@@ -1,0 +1,48 @@
+#mutual-check-root {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  pointer-events: none;
+}
+
+.mutual-check-overlay {
+  position: fixed;
+  box-sizing: border-box;
+  border: 1.5px solid transparent;
+  border-radius: 14px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.mutual-check-overlay[data-state="mutual"] {
+  border-color: #18a957;
+  background: rgba(24, 169, 87, 0.025);
+}
+
+.mutual-check-overlay[data-state="one-way"] {
+  border-color: #e5484d;
+  background: rgba(229, 72, 77, 0.025);
+}
+
+.mutual-check-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  pointer-events: none;
+}
+
+.mutual-check-overlay[data-state="mutual"] > .mutual-check-badge {
+  background: #18a957;
+}
+
+.mutual-check-overlay[data-state="one-way"] > .mutual-check-badge {
+  background: #e5484d;
+}
