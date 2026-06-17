@@ -3,6 +3,8 @@
 一个用于 `x.com` 的轻量级 Chrome 扩展，用来在用户列表中高亮显示“互关”和“单向关注”。
 
 An easy-to-use Chrome extension for `x.com` that highlights mutual follows and one-way follows in user lists.
+<img width="597" height="1133" alt="image" src="https://github.com/user-attachments/assets/5a8891d5-4f19-495d-bb36-e566485b1121" />
+
 
 ## 中文说明
 
